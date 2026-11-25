@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="title desc">
-  <title id="title">People and functions in the ntnd company brain</title>
-  <desc id="desc">Human and AI agents connect through the company brain to strategy, operations, finance, research, marketing and community functions.</desc>
+  <title id="title">People and functions in the ntnd Brain</title>
+  <desc id="desc">Human and AI agents connect through the Brain to strategy, operations, finance, research, marketing and community functions.</desc>
   <defs>
     <radialGradient id="glow"><stop stop-color="#522436" stop-opacity=".62"/><stop offset="1" stop-color="#522436" stop-opacity="0"/></radialGradient>
     <linearGradient id="bridge" x1="0" x2="1"><stop stop-color="#db83ae"/><stop offset=".55" stop-color="#f5e8d7"/><stop offset="1" stop-color="#d5f45a"/></linearGradient>

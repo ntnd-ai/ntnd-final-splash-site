@@ -50,3 +50,34 @@ if(tour){
  window.addEventListener('resize',syncToScroll,{passive:true});
  requestAnimationFrame(syncToScroll);
 }
+
+const searchStage=document.querySelector('[data-search-tour]');
+if(searchStage){
+ const steps=[...document.querySelectorAll('.brain-search-step[data-search-step]')];
+ const pin=searchStage.closest('.brain-search-pin');
+ let current='';
+ const show=step=>{
+  if(!step||step.dataset.searchStep===current)return;
+  current=step.dataset.searchStep;
+  searchStage.dataset.searchStep=current;
+  steps.forEach(item=>item===step?item.setAttribute('aria-current','step'):item.removeAttribute('aria-current'));
+ };
+ const readingLine=()=>{
+  const height=window.innerHeight||1;
+  if(window.innerWidth>820||!pin)return height*.52;
+  const top=Math.max(0,Math.min(height,pin.getBoundingClientRect().bottom));
+  return top+(height-top)/2;
+ };
+ const follow=()=>{
+  const line=readingLine();
+  const nearest=steps.reduce((best,step)=>{
+   const box=step.getBoundingClientRect();
+   const distance=Math.abs(box.top+box.height/2-line);
+   return distance<best.distance?{step,distance}:best;
+  },{step:steps[0],distance:Infinity});
+  show(nearest.step);
+ };
+ window.addEventListener('scroll',follow,{passive:true});
+ window.addEventListener('resize',follow,{passive:true});
+ requestAnimationFrame(follow);
+}

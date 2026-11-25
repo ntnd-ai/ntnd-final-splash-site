@@ -6,79 +6,79 @@
     "access": "invite_only"
   },
   "source": {
-    "commit": "7cb24c6c65bc9ef5447a9895ab22f7d2b30da3af"
+    "commit": "3faf46f97417d708197548d6ce026cd6f4a48c49"
   },
   "config": {
-    "sha256": "20035b9ee821bfed5703e515e0a7955960111b73b32df2c6c2c4a59cc1c5991f"
+    "sha256": "dd5a571da1bc40cf9d180ab1416850cba80238bd68bb9f3566fdc1d2d01e5d66"
   },
   "pages": {
     "index": {
-      "text": "8af879646c6ed642349640f52cc98415854af549b91c5b9a779730fb51da7cf5",
-      "lastmod": "2026-11-17"
+      "text": "32b208eb46ab35c6cf4ea412f7216e243cf877b4b703d7a71ae269d0c4893696",
+      "lastmod": "2026-11-25"
     },
     "product": {
-      "text": "c3c6aed5633794f82d37211829d746f986e9c2c39b041290084c53236911fdc7",
-      "lastmod": "2026-10-23"
+      "text": "a5320f8d091bed33c06e25ae3dfa36489a186f100a47e6a695480c9c3ec4645b",
+      "lastmod": "2026-11-25"
     },
     "marketplace": {
       "text": "adf649c5a90ca5b835b8f2278775216d4df79dda8626177bc1ded4ca918aa247",
       "lastmod": "2026-11-18"
     },
     "agents": {
-      "text": "eec71d00ac71d46d11a4947cb603fcfd6138a67bb0ab14cbc68c8d31edc08c3b",
-      "lastmod": "2026-10-20"
+      "text": "c6f391095ae4cf624a0aab9afc388de500d7af9c95eff6a777967aec2f285600",
+      "lastmod": "2026-11-25"
     },
     "govern": {
       "text": "8526d6733417bf20013bc480cf77dad08743141e89526aae147cb3248cd7c271",
       "lastmod": "2026-10-20"
     },
-    "company-brain": {
-      "text": "02338096b3987a87215ca025d5e76553fe0910920feb0e45ed52174aedea0eac",
-      "lastmod": "2026-10-20"
+    "brain": {
+      "text": "61814f6a8cfe360de622c49857c876e66fdbf1428dba0a4aec1d682e1fcc9fff",
+      "lastmod": "2026-11-25"
     },
     "chatrooms": {
-      "text": "4930bdf3eb504d1a12980cd8ba406869148c09d418414ac43d86b8083390fff4",
-      "lastmod": "2026-10-20"
+      "text": "2b7c635dd1d510dc34625ff5c60bdd0e05e86aa02adb561df82b11c3d0a46747",
+      "lastmod": "2026-11-25"
     },
     "technology": {
-      "text": "28dced0c26fab9ec7f714e6f7987d5d7506d5bcad0597b63f85cf5feeec39085",
-      "lastmod": "2026-10-23"
+      "text": "1c317f974cfcd56f9c3e5eafc046ef24aef7786c464662d4bcdddf36a73c2ed7",
+      "lastmod": "2026-11-25"
     },
-    "roadmap": {
-      "text": "1a2c4f1b91d4fb031332c9e1d3a4f910dc99ec2300d674ac81f26ad0d7e472ca",
-      "lastmod": "2026-11-17"
+    "blog": {
+      "text": "327ad2467e66893bc63c8d3e6f2abd8ce754be5205181a9d8b9c15f1cd82d80a",
+      "lastmod": "2026-11-25"
     },
-    "partners": {
-      "text": "1a359ee50fa4dc574a91d6f2013a8b3728fb3991fe81578817f6153e3bbd2f42",
-      "lastmod": "2026-10-20"
+    "research": {
+      "text": "7bdc16e38439bfac902c0e554e14529a0b71ff21f97b70440018bb782063bce6",
+      "lastmod": "2026-11-25"
     },
     "company": {
-      "text": "1786aecacabac7f7cccc651dbe92b0d22ba2e4c14bede06ef6166067946f5baa",
-      "lastmod": "2026-10-20"
+      "text": "ebca986b2d72cbddd9e2f97c79f63ed0a6f0cb2e1cd77d12fea465ff1a5e7d52",
+      "lastmod": "2026-11-25"
     },
     "legal": {
       "text": "1b484a07e8ac7e5b5162a6ccc10c7265047dee9013bb2be4b16dfb79637281fe",
       "lastmod": "2026-10-20"
     },
-    "vision": {
-      "text": "ea3e30a40eecde6164fab43c765be3a925f45037bfbe39971cb1aaa23ce1d584",
-      "lastmod": "2026-10-20"
-    },
     "start": {
-      "text": "d63a6e31e8dd99936d0b692888aff8a7461742eb586707e905ddadb2b86434e5",
-      "lastmod": "2026-10-20"
-    },
-    "download": {
-      "text": "8e3f67f2854b50d27f9dd738ea8043b1d34667466df67f6b8694440a32b13b4c",
-      "lastmod": "2026-11-17"
+      "text": "438b19ab4616465c9168762fc9ee32f99e27d29eacfdcbd0f3d0ba6733492ddd",
+      "lastmod": "2026-11-25"
     },
     "apply": {
-      "text": "57f22912d2315674e77829393415d8d70351169f586aa485590d87e1df81dca8",
-      "lastmod": "2026-10-20"
+      "text": "3c221ff3e4e1e539f7ae44aa3e0f162dc9e6ae6e08e15849fb54b7964e32602d",
+      "lastmod": "2026-11-25"
     },
     "release-notes": {
-      "text": "35e4b978eb02b1a01edfb4c895af0e71c2f9b478dfc95052c7ae7666ca53925d",
-      "lastmod": "2026-11-18"
+      "text": "2b691605c2c646a7b60187e36aed45d8868b0d821770d415a9ae2380a2f98028",
+      "lastmod": "2026-11-25"
+    },
+    "blog-whats-new-0-1-1": {
+      "text": "7ce361af818a8c9721a539d65abfddb4bd074ee50d441a10e1fb8cd9c714a42e",
+      "lastmod": "2026-11-25"
+    },
+    "blog-introducing-ntndos": {
+      "text": "6c2ce73d042558193c276dcef8b54047499e69e5f88a47d4ed87486313628b56",
+      "lastmod": "2026-11-25"
     },
     "privacy": {
       "text": "9216687941422f647001caa956aa4fdc67f20c3fdb97ab50e60b8c424219e52b",
@@ -108,7 +108,7 @@
   "files": {
     "404.html": {
       "algorithm": "sha256",
-      "hash": "a3a853c95d9077cbfec515f836de4aea917115d0ab7793fd4829767b4325f625"
+      "hash": "f0fb45ff9afaa892dc5fa5392aa73ad719ac3c0a7daa1b120266bdc29afe9965"
     },
     "CNAME": {
       "algorithm": "sha256",
@@ -116,23 +116,23 @@
     },
     "agents.html": {
       "algorithm": "sha256",
-      "hash": "5f567e8daa9d751eb91a35e0586de1ac20e82e79b14197e165d560e5e5752522"
+      "hash": "2eb03ac830c4b0f53a23b452f9343fb38bee8c25344cd3c476a27c806f70cfea"
     },
     "alpha-access.html": {
       "algorithm": "sha256",
-      "hash": "97ced581ddd958473bb3bc44b48f8d26cbe42cd97f448d85b6928cc5f93b25b4"
+      "hash": "5e6e5c8004d9f06404401437be3b7148c9aa6f6b771c5f0c6ffe8ef5bd8a1e26"
     },
     "alpha-licence.html": {
       "algorithm": "sha256",
-      "hash": "e03e33341a1019efc101876bcfdbc43fb2c2b1f807fa8417c4932ecc7ae738cc"
+      "hash": "747ea292dc82605a699959413a95d4fae0806814200b9e2924695ddcecc7e3fa"
     },
     "app-privacy.html": {
       "algorithm": "sha256",
-      "hash": "e1e4d603f251dc102c374a3b7781cb72eae23698808f24464fa4e4b918878d4a"
+      "hash": "3b643f99e9016dec753f6a6350b0168c0778fa32f9e233c3b6eb799faa4e06fa"
     },
     "apply.html": {
       "algorithm": "sha256",
-      "hash": "f8421748e837e090c2f5b93789eb4aaef94150572f40b34e64a4afbc2cb72849"
+      "hash": "9cdb4c1f70377ae5de88e78603564a67634f792b219ecb25a388748bc0a958d8"
     },
     "assets/app-011/G-08-clip.webm": {
       "algorithm": "sha256",
@@ -162,13 +162,17 @@
       "algorithm": "sha256",
       "hash": "907238d0c12b668a62128a74cceb94bd5a5e33b45c05447d34fbcc8ce3bf2932"
     },
+    "assets/app-brain-map-2026-11-19.jpg": {
+      "algorithm": "sha256",
+      "hash": "c1a6229bc746913218e112555fc9de6cf1a0d0f391b7ba80bd6b17663b1b8c4b"
+    },
+    "assets/app-brain-search-2026-11-19.jpg": {
+      "algorithm": "sha256",
+      "hash": "f8459c57e84b9ea3924d7f415e8fb2fcdd9e719260440b9ede6c41c6b93965a5"
+    },
     "assets/app-company-brain-2026-09-11.png": {
       "algorithm": "sha256",
       "hash": "bb2d2f9e9b1470b205c76d85f7b3f54b4f35efd82e92d22b27179bfcc3c23b25"
-    },
-    "assets/app-company-brain-map-2026-09-11.jpg": {
-      "algorithm": "sha256",
-      "hash": "9d3c72cd3fde22a1167ff088e19b379fec6e4514fd84874fd5469bfeb3925e97"
     },
     "assets/app-company-brain-orbit-2026-09-11.png": {
       "algorithm": "sha256",
@@ -230,6 +234,178 @@
       "algorithm": "sha256",
       "hash": "b8fb4ef24653b015e20a7badadd66872b6bd1f80ace5074896b4226fbcaf47f4"
     },
+    "assets/blog/introducing-ntndos/agent-autonomy.png": {
+      "algorithm": "sha256",
+      "hash": "887c45212d0b62dc272b3523335870be472d0a4e33ab5f46f4db47f379d174a4"
+    },
+    "assets/blog/introducing-ntndos/agent-tools-build100.png": {
+      "algorithm": "sha256",
+      "hash": "cfb48b116132c9c2501fe6299aca9f9431825b9027da87b73289e70c95bdf5eb"
+    },
+    "assets/blog/introducing-ntndos/agents.png": {
+      "algorithm": "sha256",
+      "hash": "2993c7bcf19c70650bc74b35a78aae359c0dfc2294c8477001d788a31d7007ab"
+    },
+    "assets/blog/introducing-ntndos/approval-card.png": {
+      "algorithm": "sha256",
+      "hash": "bdce31de1a597d783f5ad637ffcfe8d3aebc1f19033f7af7d8bd5083594dfa09"
+    },
+    "assets/blog/introducing-ntndos/approvals-build100.png": {
+      "algorithm": "sha256",
+      "hash": "33eb890382850c64e145af728a9760c63536f610e75736ca0a25a3e8ff0b43a4"
+    },
+    "assets/blog/introducing-ntndos/brain-files-doc-build100.png": {
+      "algorithm": "sha256",
+      "hash": "46cf93b732f2deb8d26671869036135f5be9e4edc8c81a04641e76fdc97635c6"
+    },
+    "assets/blog/introducing-ntndos/brain-map-build100.png": {
+      "algorithm": "sha256",
+      "hash": "4639c859e41f5b848eb97cf22955b440668c7bfec975e749a5ccbae588ca7ddc"
+    },
+    "assets/blog/introducing-ntndos/calendar-build100.png": {
+      "algorithm": "sha256",
+      "hash": "0df53ea2a4c6958c17caa4ef4531ed9a04123d9d409eb0417c431ea71fcd0f3a"
+    },
+    "assets/blog/introducing-ntndos/chat-build100.png": {
+      "algorithm": "sha256",
+      "hash": "551674ee319e8465941ea22a78e0c42f0cdf28e7f70ac5d269d7b1657e58c1b2"
+    },
+    "assets/blog/introducing-ntndos/chat-vera.png": {
+      "algorithm": "sha256",
+      "hash": "e91e2fd90996413e52e6ea1259becba3babacb7fe1a10aa920f9bbc51fbfe5ce"
+    },
+    "assets/blog/introducing-ntndos/connected-tools.png": {
+      "algorithm": "sha256",
+      "hash": "85e4fd0a4f84e04f313854c6b2298dbe8d1c8e08497b5ad8be2af26976627abc"
+    },
+    "assets/blog/introducing-ntndos/feedback-dialog.png": {
+      "algorithm": "sha256",
+      "hash": "068030d6ad05f96d20bfac192b957a8b5278786d3dc815248a9f544a54f754e0"
+    },
+    "assets/blog/introducing-ntndos/from-the-top-screens.jpg": {
+      "algorithm": "sha256",
+      "hash": "dc03e1980af92e7a97ee9a60ff03d8a4277cebd45dc19e7dc8e9b3ba4116f819"
+    },
+    "assets/blog/introducing-ntndos/govern-build100.png": {
+      "algorithm": "sha256",
+      "hash": "ecd67a9bf64f04ff573f3591d0320b496f990a1f0536259d8e02e24874b8d567"
+    },
+    "assets/blog/introducing-ntndos/home-build100.png": {
+      "algorithm": "sha256",
+      "hash": "24485008c0cb1afddace5c9b2d8ebf5d7beb230ec82b121e81b9ccebf4feeee3"
+    },
+    "assets/blog/introducing-ntndos/models-build100.png": {
+      "algorithm": "sha256",
+      "hash": "38369f57532105229db89ed34d0e93511c1163833f598075719c1e1c821786d3"
+    },
+    "assets/blog/introducing-ntndos/plan-team.png": {
+      "algorithm": "sha256",
+      "hash": "f2f4a0331ea94086e31d599a446087dfa5cfb527e6884e3da3b08024e6f00331"
+    },
+    "assets/blog/introducing-ntndos/settings-build100.png": {
+      "algorithm": "sha256",
+      "hash": "b9ef688358bd8bdad713347be087d134156c0111263b192437d6e09bf45fb1f9"
+    },
+    "assets/blog/introducing-ntndos/skills-packs.png": {
+      "algorithm": "sha256",
+      "hash": "777981edd620935b236b3cedc8fff531df367f36ff8cde88c93e515c4da401f8"
+    },
+    "assets/blog/introducing-ntndos/this-computer.png": {
+      "algorithm": "sha256",
+      "hash": "5de59e6cce2cbb152f75b3ea4e50d559a45da209d1918d62469c9b3197b3f42e"
+    },
+    "assets/blog/introducing-ntndos/workflow-build100.png": {
+      "algorithm": "sha256",
+      "hash": "6e91e5bd9ae29c9d5cf663d02d2606729ba9a6c69fd27cc086351b778689450d"
+    },
+    "assets/blog/whats-new-0-1-1/00-header-v3.jpg": {
+      "algorithm": "sha256",
+      "hash": "c465e772cf9b6a76a2af13ee1588ad1c13ce8028d2de2e3e9e932cb24f2397dd"
+    },
+    "assets/blog/whats-new-0-1-1/G-01.gif": {
+      "algorithm": "sha256",
+      "hash": "4dadb5aa91d2098aa360d5399be743bad119a8fe54fab3f791a8e3ef5811d2f9"
+    },
+    "assets/blog/whats-new-0-1-1/G-07-day.gif": {
+      "algorithm": "sha256",
+      "hash": "d27f0f1fbd1720dfdb62f6775c6c3f8857cd6276a3b76d33ad91c596fb687b88"
+    },
+    "assets/blog/whats-new-0-1-1/G-09.gif": {
+      "algorithm": "sha256",
+      "hash": "614804c0bf02b1411a7906ed2a3be945bc88d3f9697abf2460ac877191898597"
+    },
+    "assets/blog/whats-new-0-1-1/G-10.gif": {
+      "algorithm": "sha256",
+      "hash": "c6dc1c85cfa72f37b036277f0538bdd922303424ff828f24364d81ecb1af8718"
+    },
+    "assets/blog/whats-new-0-1-1/G-11.gif": {
+      "algorithm": "sha256",
+      "hash": "468964f7ad3c95fbe4ddbdb8ff70fa91016e4fad838d3c66b69d037ed994f9c7"
+    },
+    "assets/blog/whats-new-0-1-1/G-12-day.gif": {
+      "algorithm": "sha256",
+      "hash": "15dc738b05379cc2444a2153d8c35cacff9f2164546edad3d800b426f8ae1770"
+    },
+    "assets/blog/whats-new-0-1-1/G-13-day.gif": {
+      "algorithm": "sha256",
+      "hash": "e2cf3c4ec6b0d407f4ada6c25ffd4f448c6a735cdebaaa033007b9a85424e37f"
+    },
+    "assets/blog/whats-new-0-1-1/G-14-day.gif": {
+      "algorithm": "sha256",
+      "hash": "541ed5436ffaa065c58a60596ea209404733d3c5ec290c39bcec6558ca1b8527"
+    },
+    "assets/blog/whats-new-0-1-1/G-15.gif": {
+      "algorithm": "sha256",
+      "hash": "e7d1555915326e3b07c9714e3b77a2c110327ef000ad47ab91f7bf96f754e3c3"
+    },
+    "assets/blog/whats-new-0-1-1/G-16.gif": {
+      "algorithm": "sha256",
+      "hash": "7552f044454ab477c9aab6b0677e627906d6d3a24151dbda2f2c36c8f7c49d87"
+    },
+    "assets/blog/whats-new-0-1-1/G-17.gif": {
+      "algorithm": "sha256",
+      "hash": "2f64721c66f9f8cc92ac4d1e26ae99afa5ddb6c90d87173388c5e8ccd3ce62c5"
+    },
+    "assets/blog/whats-new-0-1-1/G-18.gif": {
+      "algorithm": "sha256",
+      "hash": "d041ddecf8d6ff544b4a8ce5fcc48df99347606d5fa29483b4a194f496b96f3f"
+    },
+    "assets/blog/whats-new-0-1-1/S-02-2x-w10.png": {
+      "algorithm": "sha256",
+      "hash": "2d9c551fad5345484f019066fa08668d7a34909b064f1a57320eec28a680024b"
+    },
+    "assets/blog/whats-new-0-1-1/S-06-w10.png": {
+      "algorithm": "sha256",
+      "hash": "f1e1de5be8800ea0f22c0c0f40a9a907bd27a08fb973640be752a07616f59ff8"
+    },
+    "assets/blog/whats-new-0-1-1/S-07.png": {
+      "algorithm": "sha256",
+      "hash": "462d190570fd425d436e5e0b7bf89dc7b28ca782aeb132a314c6d1fd6396115f"
+    },
+    "assets/blog/whats-new-0-1-1/S-10-2x-w10.png": {
+      "algorithm": "sha256",
+      "hash": "6d9df7584a2823b5bf9d73521fbc77581232dd2f25b1310d5036aa48ffcbdb4b"
+    },
+    "assets/blog/whats-new-0-1-1/S-11-w10.png": {
+      "algorithm": "sha256",
+      "hash": "abdcdd96a2976380e8bb5660b9f2415b06984569acae474ad89bdc9f94c655d2"
+    },
+    "assets/blog/whats-new-0-1-1/S-19-light.png": {
+      "algorithm": "sha256",
+      "hash": "1c6a45de52c2f52160c4b0461b2c1e9c2780fb042b1d0075a73605d7891cf569"
+    },
+    "assets/blog/whats-new-0-1-1/S-25.png": {
+      "algorithm": "sha256",
+      "hash": "38bbfb6a4954166a34b1214bae1aa0c0a54d20320128ce9b08d9f3083bec7c9c"
+    },
+    "assets/blog/whats-new-0-1-1/S-26-w10.png": {
+      "algorithm": "sha256",
+      "hash": "7fef961b8f4794e2d5ce09b16552801010e63217bd72d9e97c4698036b624529"
+    },
+    "assets/blog/whats-new-0-1-1/brain-montage-v0-1-1.mp4": {
+      "algorithm": "sha256",
+      "hash": "5c01f814ad75530765ab3e734843b52c49f56f144b5cd65847397f775ef6662c"
+    },
     "assets/brand/Comfortaa-OFL.txt": {
       "algorithm": "sha256",
       "hash": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a"
@@ -268,7 +444,7 @@
     },
     "assets/experience/atlas-data.mjs": {
       "algorithm": "sha256",
-      "hash": "76cd6d2f3b0bbae438946d83932815abde352e9b4b979f2da9bb03c876c5cac2"
+      "hash": "1a6014bdf7410a12036c1b099f01ac955a45be64460bca3343dcbf2df4f69caa"
     },
     "assets/experience/atlas.mjs": {
       "algorithm": "sha256",
@@ -312,11 +488,11 @@
     },
     "assets/experience/company-brain.mjs": {
       "algorithm": "sha256",
-      "hash": "82276fa2346fcd0da9d77d8a9b990f746ee2754c7910455771466e37813b8cc9"
+      "hash": "5a2a0ffa7857ad325bf9a66ccc5cc69b0daca19a6ec61403be59be5025e31195"
     },
     "assets/experience/company-people-functions.svg": {
       "algorithm": "sha256",
-      "hash": "6d6f0bd0c5a4c3afe3e1e75593ed64ace96c2f6826c55641bfb973eb1152df40"
+      "hash": "9f532ed4bfe89b533cbe8b0568fb6cba33c4ae0b36cc2141d24bd2e54c0f1a16"
     },
     "assets/experience/contact-preferences.mjs": {
       "algorithm": "sha256",
@@ -346,6 +522,14 @@
       "algorithm": "sha256",
       "hash": "5b4d31ca6160da46fbde39cbe495d100c58d49e2fdbf5dee55173999690f172e"
     },
+    "assets/experience/redirect.js": {
+      "algorithm": "sha256",
+      "hash": "ed2f0dfbd6e756bc08d7858f5054f7bf5279a3ae4c93c4132ee87bfb15588b62"
+    },
+    "assets/experience/release-notes.mjs": {
+      "algorithm": "sha256",
+      "hash": "d05429fa79bc7a1e2f987443155c5788fffbf75b0d44127671ebddfa4842d45b"
+    },
     "assets/experience/security-optimized.jpg": {
       "algorithm": "sha256",
       "hash": "cb396d393c2070615da105e0f58397498da5f2b273f5e66b31330b3ab3922cc9"
@@ -356,7 +540,7 @@
     },
     "assets/experience/site.mjs": {
       "algorithm": "sha256",
-      "hash": "ed2e27fa0c7b9b6dd919311afca51eb7e783c9a5f313e3e4289af6b7c362312a"
+      "hash": "356241293f4c718f4a03c7736262340a6590f00264069d72d1b50b7987fb8c4b"
     },
     "assets/experience/state.mjs": {
       "algorithm": "sha256",
@@ -369,10 +553,6 @@
     "assets/experience/verification.mjs": {
       "algorithm": "sha256",
       "hash": "dbe2226397d9f3b3ff1b1570c93fc81969fe30b882763b947ac302962e979e3e"
-    },
-    "assets/experience/vision-company-model.png": {
-      "algorithm": "sha256",
-      "hash": "54be314c0efa438af4d66a87cdf2bad93ee5a4a7edc58615124aca8c9aff2262"
     },
     "assets/favicon.ico": {
       "algorithm": "sha256",
@@ -409,6 +589,26 @@
     "assets/mockups/nova-journey/mockup.mjs": {
       "algorithm": "sha256",
       "hash": "36c2e18a86461757b530f6ce1124318487ff0b56b863ae7bffcd16c8157c46a4"
+    },
+    "assets/mockups/nova-tour-v2/index.html": {
+      "algorithm": "sha256",
+      "hash": "110e9e993a57f4004312122adc0f2c607bc0272128e8aebb890522c78ded4052"
+    },
+    "assets/mockups/nova-tour-v2/media/T-05.mp4": {
+      "algorithm": "sha256",
+      "hash": "f59aeb3504496c0dae3a473aa376c9e8fbb3820d651d910d66f36f741cb14a34"
+    },
+    "assets/mockups/nova-tour-v2/media/T-06.mp4": {
+      "algorithm": "sha256",
+      "hash": "decfa16962cfa4c62ffaba710c9cba15792e954715a9acd065fdc608cafc5539"
+    },
+    "assets/mockups/nova-tour-v2/tour.css": {
+      "algorithm": "sha256",
+      "hash": "83a8c3caa540163b7d1bfe2ebde1dfe9a94d2309eace33be4434fa64506483ce"
+    },
+    "assets/mockups/nova-tour-v2/tour.mjs": {
+      "algorithm": "sha256",
+      "hash": "b6aee6bc9d868aa9d63cce1c2f84cdde4d42c5d4fad971abecfb43309d82d763"
     },
     "assets/og.png": {
       "algorithm": "sha256",
@@ -472,27 +672,39 @@
     },
     "atlas.html": {
       "algorithm": "sha256",
-      "hash": "d301ff97b7897e72abc5fc91d438181b0e3da4adaeec7caea1db9dc716ddb2aa"
+      "hash": "ecb8b0af84fd36201ae81f2b947890cf2d71f16f9601513a9deb9cd66e1d84d9"
+    },
+    "blog-introducing-ntndos.html": {
+      "algorithm": "sha256",
+      "hash": "c231b991acab20248694c89a3b329d12078bc7359162dbd3324f09704842a700"
+    },
+    "blog-whats-new-0-1-1.html": {
+      "algorithm": "sha256",
+      "hash": "c00e5b74c009928ed9f57ae35a8ebfb90868ad36b5d342893a3b01b42ae5a6bb"
+    },
+    "blog.html": {
+      "algorithm": "sha256",
+      "hash": "dd90edd00d5a9f8c4b3f5ed69c54d9d89b0c9e6ae20ba85f3d2b32c70e6908fa"
     },
     "brain.html": {
       "algorithm": "sha256",
-      "hash": "8f0e9beacccdbc129b9e05996e9d2d9074ea1d5a1ce148c976cf340b8fdc1119"
+      "hash": "8f83482b7532e2a6ade41e95650efaed42d41de558081d7c49011899a26fdabb"
     },
     "chatrooms.html": {
       "algorithm": "sha256",
-      "hash": "62281bab2509084887fc670a685cb4b8f53d367ef2426c862fb9ffbf06ff7f82"
+      "hash": "cdfd5adc21cd5ebc6d2e119802aa051bed026f68d9876e5c8c80c9aeea77cb56"
     },
     "community-privacy.html": {
       "algorithm": "sha256",
-      "hash": "60ca6bb9d8457e8935bf3b74531e41b1d134fdb834d3fd15cda43779d3fd93e3"
+      "hash": "346aa63eb405513fc3f82833391628f497c373aefb363bb0844d4e186f776fdd"
     },
     "company-brain.html": {
       "algorithm": "sha256",
-      "hash": "d435f6fcdcea50c9e26e742be32ba5ab7d760255e5e18d0e1de811f918381893"
+      "hash": "805c008ec43323404e9231ccce029a14a124f2eb01437c68166e0ae36f22c92b"
     },
     "company.html": {
       "algorithm": "sha256",
-      "hash": "2092ee8d0026de5f50b0d7345f2e503c91b17503759374ca8401a14db2b721c6"
+      "hash": "7720d502d4e197c9e946f44011fff0746a38b696c50d02b3faf370f2e81b2582"
     },
     "contact-preferences.css": {
       "algorithm": "sha256",
@@ -500,47 +712,51 @@
     },
     "contact.html": {
       "algorithm": "sha256",
-      "hash": "40ee357e5cf0648e4dd81b11265da1ad68928dea63b0210aff9f997bf80d121e"
+      "hash": "49a791380fd974b70866caf9a781e984192cc617e36dcf6259ec6df87e646d0c"
     },
     "download.html": {
       "algorithm": "sha256",
-      "hash": "05a631cb790220ad7627d667f449a6fc6e17cbef05e9c66030aa5752ec4f5668"
+      "hash": "9a4082a81bc85c86452bfe4d5ccb3b104e7c817ca62eda34251afa9fbd57df4a"
     },
     "govern.html": {
       "algorithm": "sha256",
-      "hash": "3addfe7ffad28edd9006aecfb053b4bb0239d0fa425c6253627a1feb37e39973"
+      "hash": "0db7f28710068434835f1499e01e6ea12f6fa7cb3434cf22ce33558580d47bbd"
     },
     "index.html": {
       "algorithm": "sha256",
-      "hash": "e4c538d41adf06051a6f4443e9ba1f355750f3976941a3f2942ca94fc217285a"
+      "hash": "57f90f392e07c1013ce7d5e970c6822e457e771495235cb0947553824a51e1a0"
     },
     "legal.html": {
       "algorithm": "sha256",
-      "hash": "eab63a16304d3a85c60c5870c1f6a2760a5dce2f4a95abf646afdac7018ef69d"
+      "hash": "506e8aa6cecc0f2de39a0f531d96efb0dc94c857194a32d6070fcfb13c21ea7a"
     },
     "marketplace.html": {
       "algorithm": "sha256",
-      "hash": "ec905c133291c398b25cba79b6d34a6ecc14fb090ca2c3426928b43f37521ddb"
+      "hash": "2e6cd8102c51e5fb27cb421303c0ac37bd49cad63e87cb6be989b0255cac121f"
     },
     "partners.html": {
       "algorithm": "sha256",
-      "hash": "2a951d612058c8f9fc6e2b1cba1768e4b697603c681a1e199da49e5df7c1225e"
+      "hash": "6284c71da6350686ad53fdfa0230de2552131929e2200158c60789319725e0a1"
     },
     "privacy.html": {
       "algorithm": "sha256",
-      "hash": "12e3eb7802db8f89b92191fdc788426dc6015d5aaefca63c4d8f455bce82fc52"
+      "hash": "74fc39d4f621be8e867bd980e8487c62264badd3940556afbf9a01b97c35ad2d"
     },
     "product.html": {
       "algorithm": "sha256",
-      "hash": "0629c705072f1462be8b3a7efb48df22f9088c6880266037b20d6dcbf26d10a6"
+      "hash": "4a6d8d03af28dcde3917c71637664ae7bbd8b6c1cd51920e9a3a109dbafed6ca"
     },
     "release-notes.html": {
       "algorithm": "sha256",
-      "hash": "5f77de29fae1e8ddb4bfefa3b577e12446cf2516d5e3e4351bfe78e6f128c63c"
+      "hash": "1f4cf58a8bff8eb88073ecffdd6ab256d8b1811984da53c490f9e71b2c227883"
+    },
+    "research.html": {
+      "algorithm": "sha256",
+      "hash": "2eefef3eab3faeb2e5f7180aca64db2cc99d2262bf8eafbcae66afb1944e249e"
     },
     "roadmap.html": {
       "algorithm": "sha256",
-      "hash": "eb9415a3f0e873847af5613284d29aec1a93a5604bb4f0d3b047054fff6609a0"
+      "hash": "3e87e34521462820ca3e11cbb853e19dd604946368ff911a0b12d9f689a31649"
     },
     "robots.txt": {
       "algorithm": "sha256",
@@ -548,23 +764,23 @@
     },
     "site.css": {
       "algorithm": "sha256",
-      "hash": "3ef7f32003e32af0b698ecc50a6bbcf0c3827ab7dc35de570323d65fe605cf71"
+      "hash": "48762433fde422909b310662b0a064213009994d29cf3235044efe438a73c95e"
     },
     "sitemap.xml": {
       "algorithm": "sha256",
-      "hash": "e1596ad9bc522510f35321b3b405e5d75d51ac5b1b276e0c373f644bc68d7278"
+      "hash": "ed1b07a7f7165d8373f3bf638cc1cad9199e9d108f879b6e62d72aad7a66d24f"
     },
     "start.html": {
       "algorithm": "sha256",
-      "hash": "a46a61686617e7dea0aeded2af71c669feab59e9484515af94f83d43303e66b4"
+      "hash": "716ccf2896eac0560b8e5ca23d4eadec8d9a3c467aa64c5d452f3c05d955441c"
     },
     "technology.html": {
       "algorithm": "sha256",
-      "hash": "acc7885ad97274e7ddedbcda687af405370acac30345209c8bda3e7f5a6ec494"
+      "hash": "d9a23dce96c12f2aa09929e7e5463eda83527af61ab654ce2081a8b3fcc398a0"
     },
     "terms.html": {
       "algorithm": "sha256",
-      "hash": "2e0820aaf00532786bfc6715c71e70db639018d78e5a71fd04e114e5709f80e8"
+      "hash": "bf1daf1765c8b58a7ed67c46e37403018e74a528c3bb66303b17174849eb62ab"
     },
     "unsubscribe.html": {
       "algorithm": "sha256",
@@ -580,7 +796,7 @@
     },
     "vision.html": {
       "algorithm": "sha256",
-      "hash": "7047870f1a208a5075194773dc654cf96e4413e3fba16c9246fd21ffbf4b4695"
+      "hash": "7df879bc400aec4f328b3fceb6f82f205e0754c1798b60150383cd5783bcdeae"
     }
   }
 }
